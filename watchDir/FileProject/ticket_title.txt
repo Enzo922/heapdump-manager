@@ -1,0 +1,1 @@
+Information about your environment {ENVIRONMENT_NAME} and server {SERVER_NAME}. A Java dump has been taken.

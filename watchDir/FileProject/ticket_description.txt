@@ -1,0 +1,11 @@
+Dear customer,
+
+We received an alert related to your Production environment: *{ENVIRONMENT_NAME}* memory usage alert on: *{SERVER_NAME}*.
+
+The *{DATE} GMT*, we executed the following action to solve it: *Heap dump taken, node restarted*.
+
+A member of our team will soon investigate the reason of this issue and will update this ticket accordingly.
+
+Best regards,
+The Customer Support team
+

@@ -1,0 +1,20 @@
+# Fichiers système macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea
+watchdir.tar.gz
+
+# Icônes d'alias
+Icon
+
+# Fichiers de dépôt Thumbs
+._*
+
+# Fichiers cachés
+.Spotlight-V100
+.Trashes
+
+# Fichiers de sauvegarde de vim
+*~
+
