@@ -30,11 +30,3 @@ while IFS='=' read -r key value; do
         export "$key"="$value"
     fi
 done < <(cat ./config.env; echo)
-
-# Example usage of decrypted variables
-echo "FTP User: $FTP_USER"
-echo "FTP Password: $FTP_PASSWORD"
-echo "JIRA Token: $JIRA_AUTH_TOKEN"
-
-echo "toto: $JXRAY_USER"
-echo "tutu: $DIR_TO_WATCH"
