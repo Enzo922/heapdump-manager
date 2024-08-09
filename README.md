@@ -79,11 +79,14 @@ sudo yum install jq
 
 ### verif.sh
 - 1 argument: File which comes in the directory
-- Checks the file's name and extracts the project name, the number (if given), and the matching name in TPM
+- Checks the file's name and extracts the project name, the number (if given), the informations of the file (server name, environment name and date) and the matching name in TPM
 
 ### createTicket.sh
-- 1 argument: JIRA project name
-- Creates the JIRA project with the name in argument and recovers the server name, environment name, and date from the file name to create the title and description
+- 3 argument: JIRA
+    - Project name
+    - Ticket title
+    - Ticket description
+- Creates the JIRA project with the name in argument with the title and the description
 
 ### addFile.sh
 - 2 arguments:
@@ -92,12 +95,11 @@ sudo yum install jq
 - Adds the HTML File to the JIRA ticket
 
 ### cpFile.sh
-- 4 arguments:
+- 3 arguments:
     - File which comes in the directory
-    - Project name
     - FTP name
-    - Ticket number
-- Connects to the customer's FTP server and adds the file to the folder matching the JIRA ticket
+    - Ticket key (<PROJECT-NAME>-<PROJECT-NUMBER>)
+- Connects to the customer's FTP server and adds the file to the folder ticket key
 
 ### common.sh
 - No arguments

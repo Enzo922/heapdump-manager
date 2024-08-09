@@ -6,7 +6,7 @@ decrypt() {
 }
 
 # Secret key for decryption (must be the same as used for encryption)
-SECRET_KEY=""
+SECRET_KEY="MasterPasswordForDumpManager"
 
 # Load configuration variables
 while IFS='=' read -r key value; do
